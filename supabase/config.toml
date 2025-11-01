@@ -1,0 +1,13 @@
+project_id = "rwzlcpvwhnklkxblrgnl"
+
+[functions.diagnose-symptoms]
+verify_jwt = false
+
+[functions.save-diagnosis]
+verify_jwt = true
+
+[functions.save-feedback]
+verify_jwt = true
+
+[functions.get-user-history]
+verify_jwt = true
